@@ -1,0 +1,7 @@
+data/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.envdata/raw/credits.csv
+data/raw/ratings.csv
